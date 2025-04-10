@@ -1,0 +1,26 @@
+# node modules
+node_modules/
+
+# output directory
+dist/
+
+# environment variables
+.env
+
+# TypeScript cache
+*.tsbuildinfo
+
+# logs
+logs/
+*.log
+
+# system files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# OS-generated files
+*.swp
